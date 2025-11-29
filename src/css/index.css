@@ -1,3 +1,26 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
 header{
-    background-color: blue;
+    background-color: rgb(102, 199, 232);
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    padding: 10px;
+    border-bottom: none;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(243, 216, 14);
 }
