@@ -1,19 +1,9 @@
-#full-title img {
-    width: 50px;
-    height: 50px;
-}
-
-#full-title {
-    align-items: center;
-}
-
-#content {
-    background-color: rgb(108, 225, 221);
-    border: 10px solid rgb(235, 164, 70);
+.description {
+    margin-bottom: 5%;
 }
 
 .description > p {
-    font-size: clamp(12px, 0.5rem + 1.3vw, 30px);
+    font-size: clamp(12px, 0.5rem + 1.3vw, 25px);
     width: 50%;
 }
 
@@ -21,8 +11,5 @@
     display: block;
     border: 5px solid rgb(126, 89, 15);
     border-radius: 5px;
-    position: absolute;
-    width: 45%;
-    top: 8%;
-    right: 3%;
+    width: 50%;
 }

@@ -1,6 +1,8 @@
 import "./css/homePage.css";
+import homeImg1 from "./img/main-restaurant.jpg";
+import logo from "./img/logo.png";
 
-export default function loadHomePage(contentDiv, img1, img2)
+export default function loadHomePage(contentDiv)
 {
     let fullTitle = document.createElement("div");
 
@@ -9,7 +11,7 @@ export default function loadHomePage(contentDiv, img1, img2)
     title.textContent = "Pokeium Z";
 
     let titleImg = document.createElement("img");
-    titleImg.src = img2;
+    titleImg.src = logo;
 
     fullTitle.classList.add("flex");
     fullTitle.id = "full-title";
@@ -24,12 +26,11 @@ export default function loadHomePage(contentDiv, img1, img2)
 
     let mainImg = document.createElement("img");
     mainImg.id = "main-img";
-    mainImg.src = img1;
+    mainImg.src = homeImg1;
 
     description.appendChild(descriptionText);
     description.appendChild(mainImg);
 
     contentDiv.appendChild(fullTitle);
     contentDiv.appendChild(description);
-
 }

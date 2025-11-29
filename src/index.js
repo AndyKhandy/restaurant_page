@@ -1,11 +1,7 @@
 import "./css/index.css";
 
 import loadHomePage from "./homePage";
-
-import homeImg1 from "./img/main-restaurant.jpg";
-import logo from "./img/logo.png";
-
-
+import loadAboutPage from "./aboutPage";
 
 const contentDiv = document.querySelector("#content");
 const homeBtn = document.querySelector("#main-home-btn");
@@ -18,16 +14,17 @@ function clearContent()
 }
 
 window.addEventListener("DOMContentLoaded",()=>{
-    loadHomePage(contentDiv, homeImg1, logo);
+    loadHomePage(contentDiv);
 })
 
 homeBtn.addEventListener("click", ()=>{
     clearContent();
-    loadHomePage(contentDiv, homeImg1, logo);
+    loadHomePage(contentDiv);
 });
 
 aboutBtn.addEventListener("click", ()=>{
     clearContent();
+    loadAboutPage(contentDiv);
 });
 
 menuBtn.addEventListener("click", ()=>{

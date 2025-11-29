@@ -1,0 +1,8 @@
+.description.about {
+    align-items: center;
+    gap: 20px;
+}
+
+.description.reverse {
+    flex-direction: row-reverse;
+}
