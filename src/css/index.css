@@ -47,8 +47,6 @@ body {
     place-self: center;
     position: relative;
     width: 60%;
-    background-color: rgb(108, 225, 221);
     padding: 20px;
-    border: 10px solid rgb(235, 164, 70);
     min-height: 50vh;
 }

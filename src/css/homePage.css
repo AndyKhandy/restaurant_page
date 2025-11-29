@@ -7,10 +7,14 @@
     align-items: center;
 }
 
+#content {
+    background-color: rgb(108, 225, 221);
+    border: 10px solid rgb(235, 164, 70);
+}
 
 .description > p {
+    font-size: clamp(12px, 0.5rem + 1.3vw, 30px);
     width: 50%;
-    font-size: 30px;
 }
 
 .description > img {
