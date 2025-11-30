@@ -29,9 +29,10 @@ button {
     border-bottom: none;
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
-    font-size: 15px;
+    font-size: 20px;
     font-weight: bold;
     cursor: pointer;
+    font-family: inherit;
 }
 
 button:hover {
@@ -43,7 +44,7 @@ body {
     background-image: url("../img/main-beach-background.gif");
     background-size: cover;
     background-repeat: no-repeat;
-     font-family: "Sour Gummy", sans-serif;
+    font-family: "Sour Gummy", sans-serif;
 }
 
 #content {
