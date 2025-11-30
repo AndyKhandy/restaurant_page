@@ -2,6 +2,7 @@ import "./css/index.css";
 
 import loadHomePage from "./homePage";
 import loadAboutPage from "./aboutPage";
+import loadMenuPage from "./menuPage";
 
 const contentDiv = document.querySelector("#content");
 const homeBtn = document.querySelector("#main-home-btn");
@@ -29,5 +30,6 @@ aboutBtn.addEventListener("click", ()=>{
 
 menuBtn.addEventListener("click", ()=>{
     clearContent();
+    loadMenuPage(contentDiv);
 });
 

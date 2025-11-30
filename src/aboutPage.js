@@ -7,7 +7,6 @@ import "./css/about.css";
 
 export default function loadAboutPage(contentDiv)
 {
-        contentDiv.classList.add("about");
         let fullTitle = document.createElement("div");
     
         let title = document.createElement("h1");
