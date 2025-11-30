@@ -9,3 +9,17 @@
     align-items: center;
     gap: 10px;
 }
+
+.show-hover ~ p {
+    width: 70%;
+    font-size: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out,
+    visibility 0.5s ease-in-out;
+}
+
+.show-hover:hover ~ p {
+    opacity: 0.8;
+    visibility: visible;
+}

@@ -1,3 +1,5 @@
+
+
 * {
     margin: 0px;
     padding: 0px;
@@ -41,6 +43,7 @@ body {
     background-image: url("../img/main-beach-background.gif");
     background-size: cover;
     background-repeat: no-repeat;
+     font-family: "Sour Gummy", sans-serif;
 }
 
 #content {
@@ -51,6 +54,7 @@ body {
     min-height: 50vh;
     background-color: rgb(108, 225, 221);
     border: 10px solid rgb(235, 164, 70);
+    margin-bottom: 30px;
 }
 
 #full-title img {
@@ -60,4 +64,12 @@ body {
 
 #full-title {
     align-items: center;
+}
+
+#full-title h1 {
+    background-image: linear-gradient(to right, rgb(85, 82, 7), rgb(140, 8, 241));
+    text-shadow: 1px 1px 7px pink;
+    background-clip: text;
+    color: transparent;
+    font-family: "Walter Turncoat", cursive;
 }

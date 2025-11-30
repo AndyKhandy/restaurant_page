@@ -1,9 +1,10 @@
 .description {
     margin-bottom: 5%;
+    align-items: center;
 }
 
 .description > p {
-    font-size: clamp(12px, 0.5rem + 1.3vw, 25px);
+    font-size: clamp(12px, 0.5rem + 1.3vw, 23px);
     width: 50%;
 }
 
