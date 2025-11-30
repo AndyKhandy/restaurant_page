@@ -38,7 +38,7 @@ export default function loadMenuPage(contentDiv)
 function createOption(optionImg, optionMainText, optionSideText, color)
 {
     let option = document.createElement("div");
-    option.classList.add("description", "flex", "menu");
+    option.classList.add("description", "menu");
 
     let img = document.createElement("img");
     img.classList.add("item");

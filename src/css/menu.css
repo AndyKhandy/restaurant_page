@@ -1,9 +1,15 @@
+
 .description .item {
     border-radius: 50%;
     width: 150px;
     height: 150px;
     object-fit: cover;
 }
+
+.description {
+    display: flex;
+}
+
 
 .description.menu {
     align-items: center;
@@ -22,4 +28,49 @@
 .show-hover:hover ~ p {
     opacity: 0.8;
     visibility: visible;
+}
+
+@media screen and (max-width: 950px){
+    .description {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .description > p {
+        width: 100%;
+    }
+
+    .description.reverse {
+        flex-direction: column;
+    }
+
+    .description .item {
+        height: 100px;
+        width: 100px;
+    }
+
+    .show-hover {
+        text-align: center;
+    }
+
+    .show-hover p {
+        text-align: center;
+        width: 100%;
+    }
+
+    body {
+        background-image: url(../img/main-beach-2nd-background.png);
+        background-size:cover;
+    }
+
+    #content {
+        width: max(80%, 200px);
+    }
+
+    .photos {
+        padding: 0px;
+    }
+
+
 }

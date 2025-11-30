@@ -27,7 +27,7 @@ export default function loadAboutPage(contentDiv)
         //START SECTION 
 
         let startDescription = document.createElement("div");
-        startDescription.classList.add("description", "flex", "about");
+        startDescription.classList.add("description", "about");
     
         let startDescriptionText = document.createElement("p");
         startDescriptionText.textContent = "Pokeium Z first started as Mallow’s family restaurant by her father, Abe. He cooked for travelers using local Alolan plants, and soon enough, his food became so popular he opened a small restaurant in Konikoni City.";
@@ -42,7 +42,7 @@ export default function loadAboutPage(contentDiv)
         //MIDDLE SECTION
 
         let middleDescription = document.createElement("div");
-        middleDescription.classList.add("description","reverse", "flex", "about");
+        middleDescription.classList.add("description","reverse", "about");
 
         let middleDescriptionText = document.createElement("p");
         middleDescriptionText.textContent = "Abe built the restaurant around fresh ingredients from Akala Island. Mallow grew up helping him gather plants and prepare meals. As she trained to become a Trial Captain, she also learned to improve the family recipes.";
